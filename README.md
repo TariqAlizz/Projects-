@@ -2,7 +2,7 @@ Tariq Ali - Engineering Project Portfolio
 
 This repository contains selected project work samples demonstrating my experience in process engineering, project coordination, Lean Six Sigma, manufacturing improvement, supplier onboarding, and data-driven problem solving.
 
-All examples are illustrative and use synthetic data. They contain no confidential client, employer, supplier, or employee information.
+All information available is only to share project managment skills.
 
 Projects
 
