@@ -29,6 +29,4 @@ LinkedIn: linkedin.com/in/tariq62
 
 GitHub: github.com/TariqAlizz
 
-Disclaimer
-
-These work samples are created for professional demonstration purposes.
+Email: tariq.ali7@outlook.com
